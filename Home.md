@@ -18,9 +18,9 @@ If you are using react, see <https://github.com/AndrewBanks10/react-causality-re
 You can find documentation at <https://cazec.com/causalityredux/causalityredux.html>
 
 **Demos with source code.**
-+ General Demo - <https://cazec.com.com/causalityredux/causalityreduxdemo.html>
-+ Todo Demo - React demo that provides the same functionality as 100 redux lines of code in just 8 lines. <https://cazec.com.com/causalityredux/todo.htm>
-+ Counter Demo - Show a counter example and also how to access external business logic without any import of the business functions or injecting react props from the top down. <https://cazec.com.com/causalityredux/countertest.html>
++ General Demo - <https://cazec.com/causalityredux/causalityreduxdemo.html>
++ Todo Demo - React demo that provides the same functionality as 100 redux lines of code in just 8 lines. <https://cazec.com/causalityredux/todo.htm>
++ Counter Demo - Show a counter example and also how to access external business logic without any import of the business functions or injecting react props from the top down. <https://cazec.com/causalityredux/countertest.html>
 
 **NPM links**
 
